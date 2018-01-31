@@ -1,1 +1,1 @@
-Azure Compute Network Services
+Azure Network Services
