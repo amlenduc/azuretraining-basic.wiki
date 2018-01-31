@@ -1,1 +1,0 @@
-Azure Compute Storage Services
